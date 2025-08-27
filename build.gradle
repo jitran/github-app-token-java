@@ -1,0 +1,22 @@
+plugins {
+    id 'application'
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.kohsuke:github-api:1.318'
+    implementation 'com.auth0:java-jwt:4.4.0'
+    implementation 'org.bouncycastle:bcprov-jdk15on:1.70'
+}
+
+application {
+    mainClass = 'GenerateInstallationToken'
+}
+
+jar {
+    archiveFileName.set('app-token-java.jar')
+}
